@@ -116,7 +116,7 @@ def make_pdf():
     "page for more information on these sponsorship opportunities."
 
     Body_Pagraph3 ="We thank you in advance for any help you can offer. If you are interested please contact our lead " \
-    "mentor Mrs. Jennifer Levy at j.levy@tvdsb.ca."
+    "mentor Mr. Williams at T.Williams@TVDSB.ca."
 
     Body_Pagraphs4 = "Sincerely,<br/>" \
                      f"{users_name} <br/>" \
@@ -124,7 +124,7 @@ def make_pdf():
                      "230 Base Line Road West <br/>" \
                      "London, ON N6J 1W1 <br/>" \
                      "Tel: 519-452-2900 Fax: 519-452-2919 <br/>" \
-                     "Email: <u><font color='#1155cc'>j.levy@tvdsb.ca</font></u><br/>" \
+                     "Email: <u><font color='#1155cc'>T.Williams@TVDSB.ca</font></u><br/>" \
                      "Facebook: Westminster Wildbots Team 6725<br/>" \
                      "Instagram & Twitter: @Wildbots6725<br/>"
                     
@@ -159,10 +159,10 @@ def make_pdf():
     #Easy way to change colours: <font color='#827241'>Gold </font>'
 
     Body_PagraphP3_4 = "Sincerely,<br />" \
-                        "Jennifer Levy and Terry Williams<br />" \
+                        "Terry Williams<br />" \
                         "Lead Mentors<br />" \
                         "Team #6725 Westminster WildBOTS<br />" \
-                        "email: <u><font color='#1155cc'>J.Levy@TVDSB.ca</font></u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<u><font color='#1155cc'>T.Williams@TVDSB.ca</font></u><br />" \
+                        "email: <u><font color='#1155cc'>T.Williams@TVDSB.ca</font></u><br />" \
                         "websites: Team #6725: <u><font color='#1155cc'>https://wildbots.wordpress.com/</font></u> FIRST:  <u><font color='#1155cc'>https://www.firstinspires.org/</font></u><br />"
                           
 
